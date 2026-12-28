@@ -6,6 +6,11 @@
   "engines": {
     "vscode": "^1.58.0"
   },
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
   "categories": [
     "Other",
     "Programming Languages"
